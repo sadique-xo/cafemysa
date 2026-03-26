@@ -192,7 +192,7 @@ export default function VisitUs() {
           <FadeIn direction="left" delay={0.2}>
             <div className="overflow-hidden rounded-2xl border border-charcoal/5 shadow-lg">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3662.4!2d85.33!3d23.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sCafe+Mysa+Ranchi!5e0!3m2!1sen!2sin!4v1"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3663.42732131579!2d85.3029189!3d23.3365282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e1f0ddae518f%3A0x102d5a13d7e15d86!2sCafe%20Mysa%20-%20Best%20Cafe%20in%20Ranchi%20%7C%20Restro%20Cafe%20in%20Ranchi%20%7C%20Coffee%20Shop%20in%20Ranchi!5e0!3m2!1sen!2sin!4v1774538375832!5m2!1sen!2sin"
                 width="100%"
                 height="450"
                 style={{ border: 0 }}
