@@ -42,6 +42,21 @@ export const metadata: Metadata = {
     description:
       "Where every sip tells a story. The most aesthetic cafe experience in Ranchi.",
     type: "website",
+    images: [
+      {
+        url: "/images/hero.webp",
+        width: 1200,
+        height: 630,
+        alt: "Cafe Mysa — cozy restro-cafe interior in Ranchi",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Cafe Mysa | Best Cafe in Ranchi",
+    description:
+      "Where every sip tells a story. The most aesthetic cafe experience in Ranchi.",
+    images: ["/images/hero.webp"],
   },
 };
 
